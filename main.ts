@@ -1,5 +1,5 @@
 // The List Was In Cursive — entry for u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec.
-// Santa's alibi rests on handwriting, the small hours, and eggnog.
+// Santa's alibi rests on cursive handwriting, the small hours, and eggnog.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
